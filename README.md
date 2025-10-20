@@ -1,20 +1,48 @@
- I implemented real-time object detection using a pre-trained MobileNet
-SSD model with OpenCV, capable of recognizing multiple object classes
- from webcam input.
- Type: Self-initiated project (individual).
- Impact:
- Built a functional real-time detection pipeline that can recognize people,
- vehicles, and objects with bounding boxes, labels, and confidence scores.
- What I Learned:
- Learned how to integrate pre-trained deep learning models with OpenCV
- DNN, handle real-time webcam input, and apply thresholding for reliable
- detection.
- Reflection:
- Interest & Motivation: Came from my eagerness to try deep learning
- models for real-world vision applications.
- Creativity & Expression: Tuned confidence thresholds and visualized
- results with colored bounding boxes.
- Interdisciplinary Potential: Applicable to robotics, surveillance, and
- monitoring systems.
- Work Ethic & Excellence: Ensured smooth real-time performance and
- tested across different object classes
+🧠 Real-Time Object Detection using MobileNet SSD & OpenCV
+📌 Project Type
+
+Self-initiated project (Individual)
+
+🚀 Overview
+
+This project implements a real-time object detection system using a pre-trained MobileNet SSD model integrated with OpenCV’s Deep Neural Network (DNN) module.
+It recognizes multiple object classes — including people, vehicles, and everyday objects — directly from webcam input.
+
+⚙️ Features
+
+🎥 Real-time object detection from webcam feed
+
+🧩 Multi-class recognition (people, cars, etc.)
+
+📦 Bounding boxes, labels, and confidence scores
+
+🎨 Customizable confidence thresholds and colored visualizations
+
+⚡ Smooth frame processing for near real-time performance
+
+💡 Impact
+
+Successfully built a functional real-time detection pipeline capable of identifying diverse objects with reliable performance.
+
+🧩 What I Learned
+
+How to integrate pre-trained deep learning models with OpenCV DNN
+
+Managing real-time webcam input for continuous detection
+
+Applying confidence thresholding for accurate predictions
+
+🔍 Reflection
+
+Interest & Motivation: Driven by curiosity to explore deep learning models in real-world computer vision tasks.
+Creativity & Expression: Tuned thresholds and color schemes for better visualization.
+Interdisciplinary Potential: Applicable in robotics, surveillance, and smart monitoring systems.
+Work Ethic & Excellence: Ensured optimized performance and tested across various object classes.
+
+🧰 Tech Stack
+
+Python
+
+OpenCV (DNN module)
+
+MobileNet SSD (Pre-trained Caffe model)
